@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!--
+  popup.html — antarmuka popup Tab Stay Active
+
+  Copyright (c) 2026 Rafasha Alfiandi (RafashaCode)
+  Website : https://rafashacode.id
+  GitHub  : https://github.com/rafashaalfiandi/
+  Lisensi : MIT — lihat file LICENSE
+-->
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>Tab Stay Active</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="head">
+    <img src="icons/icon48.png" alt="" class="logo" />
+    <div>
+      <div class="title">Tab Stay Active</div>
+      <div class="sub" id="tabTitle">Memuat…</div>
+    </div>
+  </header>
+
+  <button id="toggle" class="toggle off" disabled>
+    <span class="label">AKTIFKAN</span>
+    <span class="hint">Klik untuk mengaktifkan tab ini</span>
+  </button>
+
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+
+  <section class="list-wrap" id="listWrap" hidden>
+    <div class="list-head">Tab yang aktif (<span id="count">0</span>)</div>
+    <ul id="list" class="list"></ul>
+    <button id="disableAll" class="link">Matikan semua</button>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-row">
+      <span class="foot-label">Perlindungan discard native. Fokus dan timer tetap dikendalikan browser.</span>
+      <button id="repair" class="link">Perbaiki sekarang</button>
+    </div>
+    <div class="credit">
+      <a href="https://rafashacode.id" target="_blank" rel="noopener noreferrer">rafashacode.id</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/rafashaalfiandi/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span aria-hidden="true">·</span>
+      <span>MIT © 2026 Rafasha Alfiandi</span>
+    </div>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
